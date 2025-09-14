@@ -1,0 +1,36 @@
+name: cpr_api
+description: Пакет для работы с API Центрального банка России
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  equatable: ^2.0.5
+  json_annotation: ^4.8.1
+  injectable: ^2.3.2
+  get_it: ^7.6.4
+  data:
+    path: ../../../data
+  data_layers:
+    path: ../../../data_layers
+  
+  # Environment variables
+  flutter_dotenv: ^5.1.0
+  xml: ^6.1.0
+  windows1251: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  injectable_generator: ^2.4.1
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
